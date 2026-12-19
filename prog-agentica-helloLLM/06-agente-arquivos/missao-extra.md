@@ -1,0 +1,1 @@
+Na sandbox existe o README.md. Descubra em quais linhas ele menciona a palavra "usar" e crie o arquivo achados.md com o resultado. Use a ferramenta buscarTexto. Ao terminar, chame finalizar.

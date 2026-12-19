@@ -1,0 +1,80 @@
+> 01
+> node --env-file=.env 01-fetch-cru.mjs
+
+== RESPOSTA CRUA (é só JSON) ==
+{
+  "id": "gen-1797637466-WK0TzzBMsWlRxkq4JJ4K",
+  "object": "chat.completion",
+  "created": 1797637466,
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "provider": "Nvidia",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Uma janela de contexto é o limite de tokens que um modelo de IA pode processar simultaneamente, incluindo tanto a entrada do usuário quanto a resposta gerada até o momento.",
+        "refusal": null,
+        "reasoning": "Here's a thinking process:\n\n1.  **Analyze User Input:**\n   - User asks: \"O que é uma janela de contexto?\" (What is a context window?)\n   - Constraints: \n     - Respond in one sentence (in pt-BR - Portuguese Brazil)\n     - Be concise\n\n2.  **Define \"context window\" (in AI/LLM context):**\n   - It's the amount of text (tokens) that a model can \"see\" or consider at once when processing input/output.\n   - Includes both the user's prompt and the model's generated response so far.\n   - Limits how much information the model can reference at a time.\n   - Measured in tokens, characters, or words depending on the system.\n\n3.  **Draft Response (in Portuguese, one sentence):**\n   - \"Uma janela de contexto é o limite de texto (medido em tokens) que um modelo de IA pode processar simultaneamente, incluindo tanto a entrada do usuário quanto a resposta gerada até o momento.\"\n   - Check constraints: One sentence? Yes. Portuguese (pt-BR)? Yes. Concise? Yes.\n\n4.  **Refine if needed:**\n   - Could make it slightly more natural: \"Uma janela de contexto é o limite de tokens que um modelo de IA consegue 'ler' de uma vez, abrangendo tanto a sua pergunta quanto a resposta em andamento.\"\n   - Still one sentence. Good.\n\n5.  **Final Output Generation:**\n   - \"Uma janela de contexto é o limite de tokens que um modelo de IA pode processar simultaneamente, incluindo tanto a entrada quanto a resposta gerada.\" (or similar)\n   - I'll output exactly that, ensuring it's one sentence in Portuguese.✅",
+        "reasoning_details": [
+          {
+            "type": "reasoning.text",
+            "text": "Here's a thinking process:\n\n1.  **Analyze User Input:**\n   - User asks: \"O que é uma janela de contexto?\" (What is a context window?)\n   - Constraints: \n     - Respond in one sentence (in pt-BR - Portuguese Brazil)\n     - Be concise\n\n2.  **Define \"context window\" (in AI/LLM context):**\n   - It's the amount of text (tokens) that a model can \"see\" or consider at once when processing input/output.\n   - Includes both the user's prompt and the model's generated response so far.\n   - Limits how much information the model can reference at a time.\n   - Measured in tokens, characters, or words depending on the system.\n\n3.  **Draft Response (in Portuguese, one sentence):**\n   - \"Uma janela de contexto é o limite de texto (medido em tokens) que um modelo de IA pode processar simultaneamente, incluindo tanto a entrada do usuário quanto a resposta gerada até o momento.\"\n   - Check constraints: One sentence? Yes. Portuguese (pt-BR)? Yes. Concise? Yes.\n\n4.  **Refine if needed:**\n   - Could make it slightly more natural: \"Uma janela de contexto é o limite de tokens que um modelo de IA consegue 'ler' de uma vez, abrangendo tanto a sua pergunta quanto a resposta em andamento.\"\n   - Still one sentence. Good.\n\n5.  **Final Output Generation:**\n   - \"Uma janela de contexto é o limite de tokens que um modelo de IA pode processar simultaneamente, incluindo tanto a entrada quanto a resposta gerada.\" (or similar)\n   - I'll output exactly that, ensuring it's one sentence in Portuguese.✅",
+            "format": "unknown",
+            "index": 0
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 45,
+    "completion_tokens": 405,
+    "total_tokens": 450,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 367,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}
+
+== OS TRÊS CAMPOS QUE IMPORTAM ==
+content       : Uma janela de contexto é o limite de tokens que um modelo de IA pode processar simultaneamente, incluindo tanto a entrada do usuário quanto a resposta gerada até o momento.
+finish_reason : stop
+usage         : {
+  prompt_tokens: 45,
+  completion_tokens: 405,
+  total_tokens: 450,
+  cost: 0,
+  is_byok: false,
+    cached_tokens: 0,
+    cache_write_tokens: 0,
+    audio_tokens: 0,
+    video_tokens: 0
+  },
+  cost_details: {
+    upstream_inference_cost: 0,
+    upstream_inference_prompt_cost: 0,
+    upstream_inference_completions_cost: 0
+  },
+  completion_tokens_details: { reasoning_tokens: 367, image_tokens: 0, audio_tokens: 0 }
+}
